@@ -1,0 +1,71 @@
+{
+  "series": "모두의창업 데일리",
+  "base_url": "https://raw.githubusercontent.com/ElleKim1004/pachiralab-daily/main",
+  "timezone": "Asia/Seoul",
+  "updated_at": "2026-12-31T09:45:00+09:00",
+  "posts": [
+    {
+      "episode": 104,
+      "folder": "moochang_104",
+      "publish_date": "2026-12-31",
+      "publish_at": "2026-12-31T10:00:00+09:00",
+      "status": "ready",
+      "title": "[모두의창업104] 창업기숙사 입주기업이 2라운드에 갔어요",
+      "post_json": "https://raw.githubusercontent.com/ElleKim1004/pachiralab-daily/main/moochang_104_post.json"
+    },
+    {
+      "episode": 105,
+      "folder": "moochang_105",
+      "publish_date": "2026-12-31",
+      "publish_at": "2026-12-31T11:00:00+09:00",
+      "status": "ready",
+      "title": "[모두의창업105] 비만 신약과 1분 도시락이 2라운드에 올랐어요",
+      "post_json": "https://raw.githubusercontent.com/ElleKim1004/pachiralab-daily/main/moochang_105_post.json"
+    },
+    {
+      "episode": 106,
+      "folder": "moochang_106",
+      "publish_date": "2026-12-31",
+      "publish_at": "2026-12-31T12:00:00+09:00",
+      "status": "ready",
+      "title": "[모두의창업106] 내년 모두의 창업 예산이 4,411억원이에요",
+      "post_json": "https://raw.githubusercontent.com/ElleKim1004/pachiralab-daily/main/moochang_106_post.json"
+    },
+    {
+      "episode": 107,
+      "folder": "moochang_107",
+      "publish_date": "2026-12-31",
+      "publish_at": "2026-12-31T13:00:00+09:00",
+      "status": "ready",
+      "title": "[모두의창업107] 쌀겨 디저트가 2라운드에 올랐어요",
+      "post_json": "https://raw.githubusercontent.com/ElleKim1004/pachiralab-daily/main/moochang_107_post.json"
+    },
+    {
+      "episode": 108,
+      "folder": "moochang_108",
+      "publish_date": "2026-12-31",
+      "publish_at": "2026-12-31T14:00:00+09:00",
+      "status": "ready",
+      "title": "[모두의창업108] 내년 멘토기관은 118곳만 뽑아요",
+      "post_json": "https://raw.githubusercontent.com/ElleKim1004/pachiralab-daily/main/moochang_108_post.json"
+    },
+    {
+      "episode": 109,
+      "folder": "moochang_109",
+      "publish_date": "2026-12-31",
+      "publish_at": "2026-12-31T15:00:00+09:00",
+      "status": "ready",
+      "title": "[모두의창업109] 100인의 첫 관문은 100초 발표예요",
+      "post_json": "https://raw.githubusercontent.com/ElleKim1004/pachiralab-daily/main/moochang_109_post.json"
+    },
+    {
+      "episode": 110,
+      "folder": "moochang_110",
+      "publish_date": "2026-12-31",
+      "publish_at": "2026-12-31T16:00:00+09:00",
+      "status": "ready",
+      "title": "[모두의창업110] 계명문화대 3명이 2라운드를 통과했어요",
+      "post_json": "https://raw.githubusercontent.com/ElleKim1004/pachiralab-daily/main/moochang_110_post.json"
+    }
+  ]
+}
