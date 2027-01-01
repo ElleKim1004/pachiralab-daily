@@ -1,0 +1,17 @@
+{
+  "series": "파키라랩 정부지원사업공고",
+  "base_url": "https://raw.githubusercontent.com/ElleKim1004/pachiralab-daily/main",
+  "timezone": "Asia/Seoul",
+  "updated_at": "2027-01-02T00:22:34+09:00",
+  "posts": [
+    {
+      "date": "2027-01-02",
+      "publish_date": "2027-01-02",
+      "publish_at": "2027-01-02T12:00:00+09:00",
+      "status": "ready",
+      "title": "[정부지원사업공고] K-수출스타 500, 기업당 사업비 최대 8억원 지원",
+      "deadline": "2027-01-15 18:00",
+      "post_json": "https://raw.githubusercontent.com/ElleKim1004/pachiralab-daily/main/govgrant_20270102_post.json"
+    }
+  ]
+}
