@@ -1,0 +1,16 @@
+{
+  "series": "파키라랩 경제 브리핑",
+  "base_url": "https://raw.githubusercontent.com/ElleKim1004/pachiralab-daily/main",
+  "timezone": "Asia/Seoul",
+  "updated_at": "2027-01-01T15:36:00+09:00",
+  "posts": [
+    {
+      "date": "2027-01-01",
+      "publish_date": "2027-01-01",
+      "publish_at": "2027-01-01T08:00:00+09:00",
+      "status": "ready",
+      "title": "연 2000만원 비과세 ISA, 가입 시기 놓치면 올해분 날아간다",
+      "post_json": "https://raw.githubusercontent.com/ElleKim1004/pachiralab-daily/main/economy_20270101_post.json"
+    }
+  ]
+}
