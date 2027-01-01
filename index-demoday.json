@@ -1,0 +1,17 @@
+{
+  "series": "파키라랩 데모데이 소식",
+  "base_url": "https://raw.githubusercontent.com/ElleKim1004/pachiralab-daily/main",
+  "timezone": "Asia/Seoul",
+  "updated_at": "2027-01-02T05:23:36+09:00",
+  "posts": [
+    {
+      "date": "2027-01-02",
+      "seq": 1,
+      "publish_date": "2027-01-02",
+      "publish_at": "2027-01-02T17:00:00+09:00",
+      "status": "ready",
+      "title": "충북대 Meet the Drapers 예선, 왜 심사를 영어로 할까?",
+      "post_json": "https://raw.githubusercontent.com/ElleKim1004/pachiralab-daily/main/demoday_20270102_1_post.json"
+    }
+  ]
+}
