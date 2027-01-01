@@ -1,0 +1,16 @@
+{
+  "series": "파키라랩 스타트업 브리핑",
+  "base_url": "https://raw.githubusercontent.com/ElleKim1004/pachiralab-daily/main",
+  "timezone": "Asia/Seoul",
+  "updated_at": "2027-01-01T07:06:29+09:00",
+  "posts": [
+    {
+      "date": "2027-01-01",
+      "publish_date": "2027-01-01",
+      "publish_at": "2027-01-01T09:30:00+09:00",
+      "status": "ready",
+      "title": "VC 대기 자금 7조2000억, 2027년 투자 경쟁은 왜 치열해질까?",
+      "post_json": "https://raw.githubusercontent.com/ElleKim1004/pachiralab-daily/main/startup_20270101_post.json"
+    }
+  ]
+}
